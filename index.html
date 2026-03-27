@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz Application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <div class="quiz-card">
+      <header class="quiz-header">
+        <h1 class="quiz-title">Quick Quiz</h1>
+        <div class="quiz-meta">
+          <div class="meta-item">
+            <span class="meta-label">Question</span>
+            <span class="meta-value" id="question-counter">1 / 5</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Score</span>
+            <span class="meta-value" id="score">0</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">High Score</span>
+            <span class="meta-value" id="high-score">0</span>
+          </div>
+          <div class="meta-item timer">
+            <span class="meta-label">Time</span>
+            <span class="meta-value" id="timer">15</span>s
+          </div>
+        </div>
+      </header>
+
+      <main class="quiz-body">
+        <div id="question-text" class="question-text">
+          <!-- Question text will be injected here -->
+        </div>
+        <div id="options-container" class="options-grid">
+          <!-- Option buttons will be injected here -->
+        </div>
+      </main>
+
+      <footer class="quiz-footer">
+        <button id="next-btn" class="btn primary" disabled>Next Question</button>
+      </footer>
+
+      <div id="result-screen" class="result-screen hidden">
+        <h2 class="result-title">Quiz Finished</h2>
+        <p class="result-score">
+          You scored <span id="final-score"></span> out of <span id="total-questions"></span>.
+        </p>
+        <p id="score-message" class="result-message"></p>
+        <button id="restart-btn" class="btn secondary">Restart Quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
